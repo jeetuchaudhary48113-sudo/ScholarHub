@@ -1,0 +1,6 @@
+{
+  "name": "ScholarHub",
+  "description": "ScholarHub – Complete Student Learning Ecosystem for Maharashtra Board SSC, HSC & beyond. Includes Notes, Mock PYQs, Textbooks, Timed Tests, Social Communities, and AI Chat Solver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
